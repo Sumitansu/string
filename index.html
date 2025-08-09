@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFFICIAL [LOSER CLAN] HALL OF SHAME</title>
+    <style>
+        /* === BASE STYLES (DESIGNED TO INFURIATE) === */
+        body {
+            font-family: 'Comic Sans MS', 'Papyrus', sans-serif; /* Psychological attack */
+            background: #000 url('https://i.imgur.com/JQ9wW1a.jpg') no-repeat fixed;
+            color: #ff5555;
+            text-align: center;
+            margin: 0;
+            cursor: url('https://i.imgur.com/krY3IjF.png'), auto; /* Middle finger cursor */
+        }
+        .header {
+            background: linear-gradient(black, #8B0000);
+            padding: 20px;
+            border-bottom: 5px solid gold;
+            animation: flash 1s infinite;
+        }
+        @keyframes flash {
+            0% { background: #8B0000; }
+            50% { background: #000; }
+            100% { background: #8B0000; }
+        }
+        h1 {
+            font-size: 4em;
+            text-shadow: 0 0 10px red;
+            margin: 0;
+            -webkit-text-stroke: 1px black;
+        }
+        h2 {
+            color: cyan;
+            font-style: italic;
+            text-shadow: 0 0 5px black;
+        }
+
+        /* === COUNTERS (TO RUB IT IN) === */
+        .counter-box {
+            background: #111;
+            border: 3px dashed red;
+            margin: 20px auto;
+            padding: 10px;
+            width: 80%;
+        }
+        .counter {
+            font-size: 2em;
+            color: gold;
+            text-shadow: 0 0 5px red;
+        }
+
+        /* === CLIP SECTION (THEIR FAILURES IN HD) === */
+        .clips-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .clip {
+            background: #222;
+            border: 3px solid red;
+            border-radius: 0;
+            padding: 10px;
+            width: 300px;
+            box-shadow: 0 0 20px red;
+            transition: transform 0.3s;
+        }
+        .clip:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+        .clip video {
+            width: 100%;
+            border: 2px solid cyan;
+        }
+        .clip p {
+            font-size: 1em;
+            color: #ff9999;
+            font-weight: bold;
+        }
+
+        /* === "THIS YOU?" TRASH TALK GALLERY === */
+        .trash-talk {
+            background: #111;
+            margin: 20px auto;
+            padding: 15px;
+            width: 80%;
+            border: 3px solid red;
+        }
+        .trash-talk img {
+            width: 45%;
+            border: 2px solid cyan;
+            margin: 5px;
+        }
+
+        /* === AUTO-GENERATED EXCUSES === */
+        .excuse-generator {
+            background: #000;
+            border: 2px solid red;
+            padding: 15px;
+            margin: 20px auto;
+            width: 70%;
+        }
+        #excuse-text {
+            font-size: 1.2em;
+            color: cyan;
+            font-style: italic;
+        }
+        #generate-excuse {
+            background: red;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* === "SKILL ISSUE" POP-UP === */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #000;
+            border: 5px solid red;
+            padding: 20px;
+            z-index: 100;
+            animation: shake 0.5s infinite;
+        }
+        @keyframes shake {
+            0% { transform: translate(-50%, -50%) rotate(-2deg); }
+            50% { transform: translate(-50%, -50%) rotate(2deg); }
+            100% { transform: translate(-50%, -50%) rotate(-2deg); }
+        }
+
+        /* === FOOTER (FINAL INSULT) === */
+        .footer {
+            background: #000;
+            padding: 15px;
+            border-top: 3px solid gold;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <!-- FLASHING HEADER -->
+    <div class="header">
+        <h1>OFFICIAL String HALL OF SHAME</h1>
+        <h2>Est. 8th August 2025 | Curated by ION</h2>
+    </div>
+
+    <!-- COUNTERS TO RUB IT IN -->
+    <div class="counter-box">
+        <div class="counter">
+            DAYS SINCE LAST WIN: <span id="days-since-win">0</span>
+        </div>
+        <div class="counter">
+            TIMES THEY BLAMED LAG: <span id="lag-excuses">27</span>
+        </div>
+        <div class="counter">
+            PEOPLE LAUGHING AT THEM: <span id="laugh-counter">0</span>
+        </div>
+    </div>
+
+    <!-- "THIS YOU?" TRASH TALK GALLERY -->
+    <div class="trash-talk">
+        <h3>"THIS YOU?" — TRASH TALK VS. REALITY</h3>
+        <img src="image.png" alt="String talking big">
+        <img src="image copy.png" alt="String getting wrecked">
+    </div>
+
+    <!-- AUTO-GENERATED EXCUSES -->
+    <div class="excuse-generator">
+        <h3>OFFICIAL String EXCUSE GENERATOR</h3>
+        <p id="excuse-text">"We only lost because our cat walked on the keyboard!"</p>
+        <button id="generate-excuse">GENERATE NEW EXCUSE</button>
+    </div>
+
+    <!-- FAILURE CLIPS -->
+    <div class="clips-container">
+        <div class="clip">
+            <video controls poster="fail-thumbnail.jpg">
+                <source src="VN20250809_071417.mp4" type="video/mp4">
+            </video>
+            <p>Their "pro player" getting 360 no-scoped (0:07)</p>
+        </div>
+        <div class="clip">
+            <video controls poster="fail-thumbnail.jpg">
+                <source src="VN20250809_072324.mp4" type="video/mp4">
+            </video>
+            <p>Their base exploding with "WASTED" overlay (HD slow-mo)</p>
+        </div>
+    </div>
+
+    <!-- "SKILL ISSUE" POP-UP (RANDOMLY TRIGGERS) -->
+    <div class="popup" id="skill-issue-popup">
+        <h2>⚠️ SKILL ISSUE DETECTED ⚠️</h2>
+        <p>String, maybe try playing with your monitor turned on next time.</p>
+    </div>
+
+    <!-- FINAL INSULT FOOTER -->
+    <div class="footer">
+        This page automatically updates every time String loses again. <br>
+        ION - Destroying Dreams Since 20XX
+    </div>
+
+    <!-- JAVASCRIPT FOR MAXIMUM SALT -->
+    <script>
+        // Days since their last win
+        const defeatDate = new Date('2024-02-15');
+        const today = new Date();
+        const diffDays = Math.floor((today - defeatDate) / (1000 * 60 * 60 * 24));
+        document.getElementById('days-since-win').innerText = diffDays;
+
+        // Random "lag excuses" counter (updates on refresh)
+        document.getElementById('lag-excuses').innerText = Math.floor(Math.random() * 50) + 20;
+
+        // Laugh counter (increases every second)
+        let laughs = 0;
+        setInterval(() => {
+            laughs += Math.floor(Math.random() * 3) + 1;
+            document.getElementById('laugh-counter').innerText = laughs;
+        }, 1000);
+
+        // Excuse Generator (random roast messages)
+        const excuses = [
+            "We only lost because our cat walked on the keyboard!",
+            "Our best player was AFK (for the whole match).",
+            "The sun was in our eyes (we play in a basement).",
+            "We were testing a new 'losing strategy'.",
+            "Our gaming chairs weren't charged."
+        ];
+        document.getElementById('generate-excuse').addEventListener('click', () => {
+            const randomExcuse = excuses[Math.floor(Math.random() * excuses.length)];
+            document.getElementById('excuse-text').innerText = `"${randomExcuse}"`;
+        });
+
+        // Random "Skill Issue" pop-up
+        setInterval(() => {
+            document.getElementById('skill-issue-popup').style.display = 'block';
+            setTimeout(() => {
+                document.getElementById('skill-issue-popup').style.display = 'none';
+            }, 3000);
+        }, 15000); // Triggers every 15 seconds
+    </script>
+</body>
+</html>
